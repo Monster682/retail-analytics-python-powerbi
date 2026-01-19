@@ -20,6 +20,8 @@ python main.py
 
 
 ------POWER BI – EXACT STEPS-------
+
+
 1️⃣ Load Data
 Open Power BI
 Get Data → Text/CSV
